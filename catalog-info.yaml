@@ -2,12 +2,12 @@ apiVersion: backstage.io/v1alpha1
 kind: Component
 metadata:
   name: intro-to-backstage-portal
-  description: An example of a Backstage application.
+  description: 'A Backstage instance for the "Introduction To Backstage: Developer Portals Made Easy" workshop provided by the Linux Foundation'
   # Example for optional annotations
   # annotations:
   #   github.com/project-slug: backstage/backstage
   #   backstage.io/techdocs-ref: dir:.
 spec:
   type: website
-  owner: john@example.com
+  owner: maintainers
   lifecycle: experimental

@@ -37,6 +37,14 @@ import { RequirePermission } from '@backstage/plugin-permission-react';
 import { catalogEntityCreatePermission } from '@backstage/plugin-catalog-common/alpha';
 import { NotificationsPage } from '@backstage/plugin-notifications';
 import { SignalsDisplay } from '@backstage/plugin-signals';
+import { githubAuthApiRef } from '@backstage/core-plugin-api';
+
+const githubProvider = {
+  id: 'github-auth-provider',
+  title: 'Github',
+  message: 'Sign in using Github',
+  apiRef: githubAuthApiRef
+}
 
 const app = createApp({
   apis,
@@ -58,7 +66,7 @@ const app = createApp({
     });
   },
   components: {
-    SignInPage: props => <SignInPage {...props} auto providers={['guest']} />,
+    SignInPage: props => <SignInPage {...props} auto provider={githubProvider} />,
   },
 });
 
